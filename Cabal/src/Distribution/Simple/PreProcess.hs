@@ -71,7 +71,6 @@ import Distribution.Types.PackageName.Magic
 import Distribution.Utils.Path
 import Distribution.Verbosity
 import Distribution.Version
-import GHC.Utils.Misc
 import System.Directory (doesDirectoryExist, doesFileExist)
 import System.FilePath
   ( dropExtensions
